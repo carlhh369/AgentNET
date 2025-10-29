@@ -1,0 +1,30 @@
+server:
+  host: "0.0.0.0"
+  port: 8080
+
+database:
+  host: "localhost"
+  port: 5432
+  user: "postgres"
+  password: "postgres"
+  dbname: "orchestrator"
+  sslmode: "disable"
+
+redis:
+  host: "localhost"
+  port: 6379
+  password: ""
+  db: 0
+
+kafka:
+  brokers:
+    - "localhost:9092"
+  topic: "tasks"
+
+logger:
+  level: "info"
+  format: "json"
+
+jwt:
+  secret: "change-me-in-production"
+  expiration: 720  # 30 days in hours
